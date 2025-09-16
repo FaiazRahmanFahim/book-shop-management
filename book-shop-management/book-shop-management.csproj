@@ -1,0 +1,283 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{EEF3ABBB-73FE-4FAB-A751-50C81DECD5E1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>book_shop_management</RootNamespace>
+    <AssemblyName>book-shop-management</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>book_shop_management.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2, Version=2.0.4.4, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.4\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AAddbookUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="AAddbookUC.Designer.cs">
+      <DependentUpon>AAddbookUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AAddUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="AAddUC.Designer.cs">
+      <DependentUpon>AAddUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminHome.Designer.cs">
+      <DependentUpon>AdminHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AManageBooksUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="AManageBooksUC.Designer.cs">
+      <DependentUpon>AManageBooksUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ConfirmationBilling.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ConfirmationBilling.Designer.cs">
+      <DependentUpon>ConfirmationBilling.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerInfo.Designer.cs">
+      <DependentUpon>CustomerInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataAccess.cs" />
+    <Compile Include="AEditInfoUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="AEditInfoUC.Designer.cs">
+      <DependentUpon>AEditInfoUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LibrarianHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LibrarianHome.Designer.cs">
+      <DependentUpon>LibrarianHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="AManageLibrarianUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include=".Designer.cs">
+      <DependentUpon>AManageLibrarianUC.cs</DependentUpon>
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ARemoveUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ARemoveUC.Designer.cs">
+      <DependentUpon>ARemoveUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AUpdateBookUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="AUpdateBookUC.Designer.cs">
+      <DependentUpon>AUpdateBookUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AHistoryUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="AHistoryUC.Designer.cs">
+      <DependentUpon>AHistoryUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LTakeOrderUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="LTakeOrderUC.Designer.cs">
+      <DependentUpon>LTakeOrderUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LHistoryUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="LHistoryUC.Designer.cs">
+      <DependentUpon>LHistoryUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="recover.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="recover.Designer.cs">
+      <DependentUpon>recover.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AAddbookUC.resx">
+      <DependentUpon>AAddbookUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AAddUC.resx">
+      <DependentUpon>AAddUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminHome.resx">
+      <DependentUpon>AdminHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AEditInfoUC.resx">
+      <DependentUpon>AEditInfoUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AManageBooksUC.resx">
+      <DependentUpon>AManageBooksUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ConfirmationBilling.resx">
+      <DependentUpon>ConfirmationBilling.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerInfo.resx">
+      <DependentUpon>CustomerInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LibrarianHome.resx">
+      <DependentUpon>LibrarianHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AManageLibrarianUC.resx">
+      <DependentUpon>AManageLibrarianUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="ARemoveUC.resx">
+      <DependentUpon>ARemoveUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AUpdateBookUC.resx">
+      <DependentUpon>AUpdateBookUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AHistoryUC.resx">
+      <DependentUpon>AHistoryUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LTakeOrderUC.resx">
+      <DependentUpon>LTakeOrderUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LHistoryUC.resx">
+      <DependentUpon>LHistoryUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="recover.resx">
+      <DependentUpon>recover.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1081856-200.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3099886.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\vector-login-sign-icon.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\vector-login-sign-icon1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exit-icon-vector-22391092.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_3257883.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3532840.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngtree-background-blue-watercolor-with-unique-shape-for-powerpoint-banner-backdrop-poster-image_740827.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngtree-background-blue-watercolor-with-unique-shape-for-powerpoint-banner-backdrop-poster-image_7408271.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngtree-background-blue-watercolor-with-unique-shape-for-powerpoint-banner-backdrop-poster-image_7408272.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngtree-background-blue-watercolor-with-unique-shape-for-powerpoint-banner-backdrop-poster-image_7408273.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngtree-background-blue-watercolor-with-unique-shape-for-powerpoint-banner-backdrop-poster-image_7408274.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngtree-background-blue-watercolor-with-unique-shape-for-powerpoint-banner-backdrop-poster-image_7408275.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngtree-background-blue-watercolor-with-unique-shape-for-powerpoint-banner-backdrop-poster-image_7408276.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
